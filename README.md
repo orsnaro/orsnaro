@@ -9,7 +9,7 @@
 <p align="center"><sub>Streaks count UTC API-visible contributions, excluding selected repos.</sub></p>
 
 * 🧐   Currently Interested in Backend Engineering.
-* 🎓   Grad Project: [Arch. Diagram  Here](https://orsnaro.github.io/Reality-SimSuit-Arch/) & [Website Here](https://reality-sim-suit.vercel.app/) & [More Here](https://www.canva.com/design/DAGNWeKD49I/Ar8PWySl1M78CNMUcmHHVQ/view#31)
+* 🎓   Grad Project: [Arch. Diagram  Here](https://orsnaro.github.io/Reality-SimSuit-Arch/) & [Website Here](https://reality-sim-suit.vercel.app/) & [More Here](https://www.canva.com/design/DAGNWeKD49I/Ar8PWySl1M78CNMUcmHHVQ/view#1)
 * 🌱   Currently learning Docker, MongoDB, DotNet.
 * 📚   Recently Read 《Clean Code》
 * ✍🏻   I write my personal thoughts on Programming & Tech in my [Tech. & Discussions Channel in Discord](https://discord.com/invite/Y23B7R3FPq)
