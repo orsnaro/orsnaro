@@ -84,6 +84,8 @@
   <img src="https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white" alt="Unity" style="height:26px;">
   <img src="https://img.shields.io/badge/VR-009688?style=flat&logo=oculus&logoColor=white" alt="VR" style="height:26px;">
   <img src="https://img.shields.io/badge/Proteus-00599C?style=flat&logo=proteus&logoColor=white" alt="Proteus" style="height:26px;">
+  <img src="https://img.shields.io/badge/OpenCode-181818?style=flat&logo=opencode&logoColor=white" alt="OpenCode" style="height:26px;">
+  <img src="https://img.shields.io/badge/Hermes%20Agent-7C3AED?style=flat&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8%2F9hAAABqklEQVR42oVTwa3jIBScjf4dOoBUgLcC5ApIKnA6SAn5HaBU4BLsNLC2pdxRKjAdGFcwe9iA4uRL%2By7A4zEMbwYAAMmKZEdy4f9jedZWAPDrOQl4i5QSHo8HAEApBa01fojfOwDfr5lxHFHXNY7HI8ZxRAgB%2B%2F0edV0jpfQO8I1X2pfLhUIIAiAAWmvZdR3P5zMB0Hv%2F8ZwvADJT1lrjdDpBSlmuuF6v8N4jxoi%2B76G1xuFwyNsSGco5RyklAWxYAKAxhkIICiHonNtQKADW2lJsjKG19gNICEEp5c8AbdtSKcV5nhlCoLWWy7LQWkspJaWUBXCe50%2BADJI386i1LgzyE9u2LWd2r5rEGBFjBICie17nRgshMI5jye3ezfOqdS40xpTcuq6Ypqmsv3JhVVWYpgm32w3ruiKlBGNMcWF25dP6iDH%2BY0kyDcNAay2dc5vON01TGviqhtaawzCQZALJniS997TW0hhTipZlofeeSikaYzYXhBBIss8%2FsaiQbSuEoPeewzBsut51HZumIcmUf2QG6Ukm5xwBUClVQDfmX5b1fr%2F%2FyYf%2FAkD687uW4R4WAAAAAElFTkSuQmCC" alt="Hermes Agent" style="height:26px;">
 </div>
 
   </div>
